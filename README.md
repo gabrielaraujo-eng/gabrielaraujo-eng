@@ -30,12 +30,21 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
 <table>
   <tr>
     <td align="center" width="50%">
+    <a href="https://gabrielaraujo-eng.github.io/farda_militar/">
+    <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/farda_militar/main/assets/farda-banner.png" alt="Prévia original do jogo FARDA, simulador de vida militar no Brasil" width="100%" />
+    </a><br />
+    <strong>FARDA — Simulador de vida militar</strong><br />
+    <a href="https://gabrielaraujo-eng.github.io/farda_militar/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/farda_militar">Repositório</a>
+    </td>
+    <td align="center" width="50%">
     <a href="https://gabrielaraujo-eng.github.io/aethra-online/">
     <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/aethra-online/main/assets/aethra-cover.png" alt="Prévia do Aethra Online" width="100%" />
     </a><br />
     <strong>Aethra Online</strong><br />
     <a href="https://gabrielaraujo-eng.github.io/aethra-online/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/aethra-online">Repositório</a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
     <a href="https://gabrielaraujo-eng.github.io/Curso_senai/">
     <img src="https://opengraph.githubassets.com/1/gabrielaraujo-eng/Curso_senai" alt="Prévia do portfólio do Curso SENAI" width="100%" />
@@ -43,8 +52,6 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
     <strong>Curso SENAI</strong><br />
     <a href="https://gabrielaraujo-eng.github.io/Curso_senai/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/Curso_senai">Repositório</a>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
     <a href="https://gabrielaraujo-eng.github.io/JavaScript-Visualmente/">
     <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/JavaScript-Visualmente/main/public/assets/javascript-visualmente-og-v2.jpg" alt="Prévia do JavaScript Visualmente" width="100%" />
@@ -52,6 +59,8 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
     <strong>JavaScript Visualmente</strong><br />
     <a href="https://gabrielaraujo-eng.github.io/JavaScript-Visualmente/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/JavaScript-Visualmente">Repositório</a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
     <a href="https://gabrielaraujo-eng.github.io/museu-de-linguagens-do-mundo/">
     <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/museu-de-linguagens-do-mundo/main/og-share.png" alt="Prévia do Museu de Linguagens do Mundo" width="100%" />
@@ -59,8 +68,6 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
     <strong>Museu de Linguagens do Mundo</strong><br />
     <a href="https://gabrielaraujo-eng.github.io/museu-de-linguagens-do-mundo/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/museu-de-linguagens-do-mundo">Repositório</a>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
     <a href="https://gabrielaraujo-eng.github.io/provao-paulista-2027/">
     <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/provao-paulista-2027/main/public/assets/provao-paulista-2027-og.png" alt="Prévia do Provão Paulista 2027" width="100%" />
@@ -68,6 +75,8 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
     <strong>Provão Paulista 2027</strong><br />
     <a href="https://gabrielaraujo-eng.github.io/provao-paulista-2027/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/provao-paulista-2027">Repositório</a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
     <a href="https://gabrielaraujo-eng.github.io/matematica-blitz/">
     <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/matematica-blitz/main/assets/matematica-blitz-card.svg" alt="Prévia do jogo Matemática Blitz" width="100%" />
@@ -75,8 +84,6 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
     <strong>Matemática Blitz</strong><br />
     <a href="https://gabrielaraujo-eng.github.io/matematica-blitz/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/matematica-blitz">Repositório</a>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
     <a href="https://gabrielaraujo-eng.github.io/gabriel-hypotenuse-calc/">
     <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/gabriel-hypotenuse-calc/main/public/og-share.png" alt="Prévia da Calculadora de Hipotenusa" width="100%" />
@@ -84,6 +91,8 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
     <strong>Calculadora de Hipotenusa</strong><br />
     <a href="https://gabrielaraujo-eng.github.io/gabriel-hypotenuse-calc/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/gabriel-hypotenuse-calc">Repositório</a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
     <a href="https://gabrielaraujo-eng.github.io/super-mauricio/">
     <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/super-mauricio/main/assets/super-mauricio-banner.png" alt="Prévia do SuperMauricio" width="100%" />
@@ -91,8 +100,6 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
     <strong>SuperMauricio</strong><br />
     <a href="https://gabrielaraujo-eng.github.io/super-mauricio/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/super-mauricio">Repositório</a>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
     <a href="https://gabrielaraujo-eng.github.io/manutencao-industrial-banco-360/">
     <img src="assets/manutencao-industrial-menu-cover.png" alt="Captura do menu inicial do projeto Manutenção Industrial — Banco de Dados SENAI" width="100%" />
@@ -100,6 +107,8 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
     <strong>Manutenção Industrial — Banco de Dados · SENAI</strong><br />
     <a href="https://gabrielaraujo-eng.github.io/manutencao-industrial-banco-360/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/manutencao-industrial-banco-360">Repositório</a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
     <a href="https://gotavertice-gj.web.app/apresentacao/">
     <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/GotaVertice/main/public/assets/gotavertice-social.jpg" alt="Prévia do GotaVértice" width="100%" />
@@ -107,8 +116,6 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
     <strong>GotaVértice</strong><br />
     <a href="https://gotavertice-gj.web.app/apresentacao/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/GotaVertice">Repositório</a>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
     <a href="https://gabriel-lucio-arcade-c27ec.web.app/">
     <img src="https://gabriel-lucio-arcade-c27ec.web.app/og-image.png" alt="Prévia do Arcade Gabriel" width="100%" />
@@ -116,6 +123,8 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
     <strong>Arcade Gabriel</strong><br />
     <a href="https://gabriel-lucio-arcade-c27ec.web.app/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/arcade-site">Repositório</a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
     <a href="https://gabrielaraujo-eng.github.io/bastiao-3d/">
     <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/bastiao-3d/main/assets/bastiao-3d-banner.png" alt="Prévia do Bastião 3D" width="100%" />
@@ -123,8 +132,6 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
     <strong>Bastião 3D</strong><br />
     <a href="https://gabrielaraujo-eng.github.io/bastiao-3d/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/bastiao-3d">Repositório</a>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
     <a href="https://gabrielaraujo-eng.github.io/cassino-pixel/">
     <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/cassino-pixel/main/assets/cassino-pixel-banner.png" alt="Prévia do Cassino Pixel" width="100%" />
@@ -132,6 +139,8 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
     <strong>Cassino Pixel</strong><br />
     <a href="https://gabrielaraujo-eng.github.io/cassino-pixel/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/cassino-pixel">Repositório</a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
     <a href="https://gabrielaraujo-eng.github.io/clicker/">
     <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/clicker/main/assets/clicker-banner.png" alt="Prévia do Clicker" width="100%" />
@@ -139,8 +148,6 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
     <strong>Clicker</strong><br />
     <a href="https://gabrielaraujo-eng.github.io/clicker/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/clicker">Repositório</a>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
     <a href="https://gabrielaraujo-eng.github.io/5h-no-banheiro/">
     <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/5h-no-banheiro/main/assets/5h-no-banheiro-banner.png" alt="Prévia do 5h no Banheiro" width="100%" />
@@ -148,6 +155,8 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
     <strong>5h no Banheiro</strong><br />
     <a href="https://gabrielaraujo-eng.github.io/5h-no-banheiro/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/5h-no-banheiro">Repositório</a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
     <a href="https://gabrielaraujo-eng.github.io/xadrez/">
     <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/xadrez/main/assets/xadrez-banner.png" alt="Prévia do Xadrez" width="100%" />
@@ -155,8 +164,6 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
     <strong>Xadrez</strong><br />
     <a href="https://gabrielaraujo-eng.github.io/xadrez/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/xadrez">Repositório</a>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
     <a href="https://gabrielaraujo-eng.github.io/CapivaPizza/">
     <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/CapivaPizza/main/img/og-share.jpg" alt="Prévia do CapivaPizza" width="100%" />
@@ -164,6 +171,8 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
     <strong>CapivaPizza</strong><br />
     <a href="https://gabrielaraujo-eng.github.io/CapivaPizza/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/CapivaPizza">Repositório</a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
     <a href="https://gabrielaraujo-eng.github.io/SmartCoffee/">
     <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/SmartCoffee/main/IMG/og-share.jpg" alt="Prévia do SmartCoffee" width="100%" />
@@ -171,8 +180,6 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
     <strong>SmartCoffee</strong><br />
     <a href="https://gabrielaraujo-eng.github.io/SmartCoffee/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/SmartCoffee">Repositório</a>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
     <a href="https://gabrielaraujo-eng.github.io/math-formulas-site/">
     <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/math-formulas-site/main/og-share.png" alt="Prévia do Math Formulas Site" width="100%" />
@@ -180,6 +187,8 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
     <strong>Math Formulas Site</strong><br />
     <a href="https://gabrielaraujo-eng.github.io/math-formulas-site/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/math-formulas-site">Repositório</a>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
     <a href="https://gabrielaraujo-eng.github.io/math-dictionary-haskell/">
     <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/math-dictionary-haskell/main/og-share.png" alt="Prévia do Math Dictionary Haskell" width="100%" />
@@ -187,8 +196,6 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
     <strong>Math Dictionary Haskell</strong><br />
     <a href="https://gabrielaraujo-eng.github.io/math-dictionary-haskell/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/math-dictionary-haskell">Repositório</a>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="50%">
     <a href="https://gabrielaraujo-eng.github.io/prime-calculator/">
     <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/prime-calculator/main/og-share.png" alt="Prévia do Prime Calculator" width="100%" />
