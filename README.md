@@ -30,18 +30,18 @@ Tenho experiência prática com desenvolvimento front-end, React, TypeScript, Vi
 <table>
   <tr>
     <td align="center" width="50%">
-    <a href="https://gabrielaraujo-eng.github.io/farda_militar/">
-    <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/farda_militar/main/assets/farda-banner.png" alt="Prévia original do jogo FARDA, simulador de vida militar no Brasil" width="100%" />
-    </a><br />
-    <strong>FARDA — Simulador de vida militar</strong><br />
-    <a href="https://gabrielaraujo-eng.github.io/farda_militar/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/farda_militar">Repositório</a>
-    </td>
-    <td align="center" width="50%">
     <a href="https://gabrielaraujo-eng.github.io/aethra-online/">
     <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/aethra-online/main/assets/aethra-cover.png" alt="Prévia do Aethra Online" width="100%" />
     </a><br />
     <strong>Aethra Online</strong><br />
     <a href="https://gabrielaraujo-eng.github.io/aethra-online/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/aethra-online">Repositório</a>
+    </td>
+    <td align="center" width="50%">
+    <a href="https://gabrielaraujo-eng.github.io/farda_militar/">
+    <img src="https://raw.githubusercontent.com/gabrielaraujo-eng/farda_militar/main/assets/farda-banner.png" alt="Prévia original do jogo FARDA, simulador de vida militar no Brasil" width="100%" />
+    </a><br />
+    <strong>FARDA — Simulador de vida militar</strong><br />
+    <a href="https://gabrielaraujo-eng.github.io/farda_militar/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/farda_militar">Repositório</a>
     </td>
   </tr>
   <tr>
