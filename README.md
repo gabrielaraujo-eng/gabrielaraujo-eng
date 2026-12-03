@@ -251,7 +251,6 @@ Os projetos estão organizados por tipo para facilitar a navegação. Cada card 
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=gabrielaraujo-eng&color=ff0000&style=for-the-badge&label=VISITAS" alt="Visitas ao perfil" />
   <img src="https://img.shields.io/github/followers/gabrielaraujo-eng?style=for-the-badge&color=ff0000&labelColor=000000&label=SEGUIDORES" alt="Seguidores no GitHub" />
   <img src="https://img.shields.io/github/stars/gabrielaraujo-eng?style=for-the-badge&color=ff0000&labelColor=000000&label=ESTRELAS" alt="Estrelas recebidas nos repositórios" />
 </p>
