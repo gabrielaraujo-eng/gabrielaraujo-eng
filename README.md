@@ -120,6 +120,11 @@ Os projetos estão organizados por tipo para facilitar a navegação. Cada card 
       <h3>Randow New Gamew</h3>
       <a href="https://gabrielaraujo-eng.github.io/randow-new-gamew/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/randow-new-gamew">Repositório</a>
     </td>
+    <td align="center" width="50%">
+      <a href="https://gabrielaraujo-eng.github.io/SnipeGar/"><img src="https://raw.githubusercontent.com/gabrielaraujo-eng/SnipeGar/main/assets/snipegar-banner.png" alt="Banner do SnipeGar, FPS de precisão em primeira pessoa com alvos de treino" width="100%" /></a><br />
+      <h3>SnipeGar</h3>
+      <a href="https://gabrielaraujo-eng.github.io/SnipeGar/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/SnipeGar">Repositório</a>
+    </td>
   </tr>
 </table>
 
