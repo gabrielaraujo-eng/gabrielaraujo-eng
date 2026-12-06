@@ -1,0 +1,65 @@
+name: Link Checker
+
+on:
+  push:
+    paths:
+      - README.md
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  link-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Check README links
+        id: lychee
+        continue-on-error: true
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --verbose --no-progress --exclude-mail --exclude-loopback README.md
+          fail: true
+          output: ./lychee-report.md
+          format: markdown
+          jobSummary: true
+      - name: Sync persistent failure issue
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CURRENT_OUTCOME: ${{ steps.lychee.outcome }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_URL: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          title="[Link Checker] Broken links in profile README"
+          previous="$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/link-checker.yml/runs?per_page=10" --jq ".workflow_runs | map(select(.id != ${RUN_ID})) | .[0].conclusion // "none"")"
+          issue="$(gh api "repos/${GITHUB_REPOSITORY}/issues?state=open&per_page=100" --jq ".[] | select(.pull_request|not) | select(.title == "${title}") | .number" | head -n 1)"
+          if [ "${CURRENT_OUTCOME}" = "failure" ]; then
+            if [ "${previous}" = "failure" ]; then
+              report="$(cat ./lychee-report.md 2>/dev/null || true)"
+              body=$(printf 'O Link Checker falhou em duas execuções consecutivas.
+
+Execução: %s
+
+Relatório:
+```text
+%s
+```' "${RUN_URL}" "${report}")
+              if [ -z "${issue}" ]; then
+                gh issue create --repo "${GITHUB_REPOSITORY}" --title "${title}" --body "${body}"
+              else
+                gh issue comment "${issue}" --repo "${GITHUB_REPOSITORY}" --body "${body}"
+              fi
+            else
+              echo "Falha possivelmente temporária; aguardando uma segunda execução consecutiva."
+            fi
+          elif [ -n "${issue}" ]; then
+            gh issue comment "${issue}" --repo "${GITHUB_REPOSITORY}" --body "O Link Checker voltou a passar em ${RUN_URL}. Fechando a issue persistente."
+            gh issue close "${issue}" --repo "${GITHUB_REPOSITORY}"
+          fi
