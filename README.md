@@ -1,7 +1,6 @@
 <div align="center">
   <h1>Gabriel Lúcio de Araújo</h1>
     <img src="https://komarev.com/ghpvc/?username=gabrielaraujo-eng&color=ff0000&style=for-the-badge&label=VISITAS" alt="Visitas ao perfil" />
-    <a href="https://github.com/gabrielaraujo-eng/gabrielaraujo-eng/actions/workflows/link-checker.yml"><img src="https://github.com/gabrielaraujo-eng/gabrielaraujo-eng/actions/workflows/link-checker.yml/badge.svg" alt="Link Checker" /></a>
   <br>
   <p><strong>Desenvolvedor Full Stack em formação · <a href="https://gabrielaraujo-eng.github.io/Curso_senai/">Curso_SENAI</a></strong></p>
   <p>Transformo ideias e estudos em aplicações web, experiências interativas e projetos práticos.</p>
