@@ -23,7 +23,7 @@ jobs:
         continue-on-error: true
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --verbose --no-progress --exclude-mail --exclude-loopback README.md
+          args: --verbose --no-progress --include-mail=false --exclude-loopback README.md
           fail: true
           output: ./lychee-report.md
           format: markdown
@@ -38,19 +38,17 @@ jobs:
         run: |
           set -euo pipefail
           title="[Link Checker] Broken links in profile README"
-          previous="$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/link-checker.yml/runs?per_page=10" --jq ".workflow_runs | map(select(.id != ${RUN_ID})) | .[0].conclusion // "none"")"
-          issue="$(gh api "repos/${GITHUB_REPOSITORY}/issues?state=open&per_page=100" --jq ".[] | select(.pull_request|not) | select(.title == "${title}") | .number" | head -n 1)"
+          previous=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/link-checker.yml/runs?per_page=10" --jq ".workflow_runs | map(select(.id != ${RUN_ID})) | .[0].conclusion // \"none\"")
+          issue=$(gh api "repos/${GITHUB_REPOSITORY}/issues?state=open&per_page=100" --jq '.[] | select(.pull_request|not) | select(.title == "[Link Checker] Broken links in profile README") | .number' | head -n 1)
           if [ "${CURRENT_OUTCOME}" = "failure" ]; then
             if [ "${previous}" = "failure" ]; then
-              report="$(cat ./lychee-report.md 2>/dev/null || true)"
-              body=$(printf 'O Link Checker falhou em duas execuções consecutivas.
+              report=$(cat ./lychee-report.md 2>/dev/null || true)
+              body="O Link Checker falhou em duas execuções consecutivas.
 
-Execução: %s
+Execução: ${RUN_URL}
 
 Relatório:
-```text
-%s
-```' "${RUN_URL}" "${report}")
+${report}"
               if [ -z "${issue}" ]; then
                 gh issue create --repo "${GITHUB_REPOSITORY}" --title "${title}" --body "${body}"
               else
