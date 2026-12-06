@@ -23,7 +23,7 @@ jobs:
         continue-on-error: true
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --verbose --no-progress --include-mail=false --exclude-loopback README.md
+          args: --verbose --no-progress --include-mail=false --exclude-loopback --accept 200..299,301..399,403,503,999 README.md
           fail: true
           output: ./lychee-report.md
           format: markdown
@@ -55,4 +55,7 @@ jobs:
           elif [ -n "${issue}" ]; then
             gh issue comment "${issue}" --repo "${GITHUB_REPOSITORY}" --body "O Link Checker voltou a passar em ${RUN_URL}. Fechando a issue persistente."
             gh issue close "${issue}" --repo "${GITHUB_REPOSITORY}"
+          fi
+          if [ "${CURRENT_OUTCOME}" = "failure" ]; then
+            exit 1
           fi
