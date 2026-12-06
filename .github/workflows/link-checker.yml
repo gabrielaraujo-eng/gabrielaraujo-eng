@@ -43,12 +43,7 @@ jobs:
           if [ "${CURRENT_OUTCOME}" = "failure" ]; then
             if [ "${previous}" = "failure" ]; then
               report=$(cat ./lychee-report.md 2>/dev/null || true)
-              body="O Link Checker falhou em duas execuções consecutivas.
-
-Execução: ${RUN_URL}
-
-Relatório:
-${report}"
+              body=$(printf '%s\n\nExecução: %s\n\nRelatório:\n%s' "O Link Checker falhou em duas execuções consecutivas." "${RUN_URL}" "${report}")
               if [ -z "${issue}" ]; then
                 gh issue create --repo "${GITHUB_REPOSITORY}" --title "${title}" --body "${body}"
               else
