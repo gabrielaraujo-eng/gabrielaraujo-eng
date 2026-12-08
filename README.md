@@ -299,5 +299,5 @@ Os projetos estão organizados por tipo para facilitar a navegação. Cada card 
 Curso Técnico em Desenvolvimento de Sistemas no SENAI, com estudos de desenvolvimento web, back-end, bancos de dados e modelagem. Em projetos de equipe, pratico comunicação, organização de tarefas e versionamento.
 
 - E-mail: [gabriellucio0908@gmail.com](mailto:gabriellucio0908@gmail.com)
-- LinkedIn: [Gabriel Lúcio de Araújo](https://www.linkedin.com/in/gabriel-lúcio-de-araújo-b179b93b4/)
+- LinkedIn: [Gabriel Lúcio de Araújo(fora do ar, por enquanto.)](https://github.com/gabrielaraujo-eng)
 - Outra conta com estudos e projetos: [@Nagato09-dev](https://github.com/Nagato09-dev)
