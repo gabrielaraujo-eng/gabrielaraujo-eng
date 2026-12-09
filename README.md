@@ -61,6 +61,13 @@ Os projetos estão organizados por tipo para facilitar a navegação. Cada card 
       <a href="https://gabrielaraujo-eng.github.io/aethra-online/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/aethra-online">Repositório</a>
     </td>
     <td align="center" width="50%">
+      <a href="https://gabrielaraujo-eng.github.io/hackeando-o-sistema/"><img src="https://raw.githubusercontent.com/gabrielaraujo-eng/hackeando-o-sistema/main/assets/banner-hackeando-o-sistema-terminal.webp" alt="Prévia do jogo Hackeando o Sistema" width="100%" /></a><br />
+      <h3>Hackeando o Sistema</h3>
+      <a href="https://gabrielaraujo-eng.github.io/hackeando-o-sistema/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/hackeando-o-sistema">Repositório</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
       <a href="https://gabrielaraujo-eng.github.io/farda_militar/"><img src="https://raw.githubusercontent.com/gabrielaraujo-eng/farda_militar/main/assets/farda-banner.png" alt="Prévia original do jogo FARDA, simulador de vida militar no Brasil" width="100%" /></a><br />
       <h3>FARDA — Simulador de vida militar</h3>
       <a href="https://gabrielaraujo-eng.github.io/farda_militar/">Jogar agora</a> · <a href="https://github.com/gabrielaraujo-eng/farda_militar">Repositório</a>
