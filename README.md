@@ -168,7 +168,11 @@ Os projetos estão organizados por tipo para facilitar a navegação. Cada card 
       <h3>Manutenção Industrial — Banco de Dados · SENAI</h3>
       <a href="https://gabrielaraujo-eng.github.io/manutencao-industrial-banco-360/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/manutencao-industrial-banco-360">Repositório</a>
     </td>
-    <td></td>
+    <td align="center" width="50%">
+      <a href="https://nagato09-dev.github.io/roleta-do-caos/"><img src="https://raw.githubusercontent.com/Nagato09-dev/roleta-do-caos/main/assets/banner.png" alt="Prévia da Roleta do Caos" width="100%" /></a><br />
+      <h3>Roleta do Caos</h3>
+      <a href="https://nagato09-dev.github.io/roleta-do-caos/">Abrir projeto</a> · <a href="https://github.com/Nagato09-dev/roleta-do-caos">Repositório</a>
+    </td>
   </tr>
 </table>
 
