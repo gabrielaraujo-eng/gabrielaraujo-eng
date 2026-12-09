@@ -181,7 +181,7 @@ Os projetos estão organizados por tipo para facilitar a navegação. Cada card 
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="https://gabrielaraujo-eng.github.io/nebulaSO/"><img src="https://raw.githubusercontent.com/gabrielaraujo-eng/nebulaSO/main/assets/icon.svg" alt="Ícone do Nébula, sistema operacional web" width="100%" /></a><br />
+      <a href="https://gabrielaraujo-eng.github.io/nebulaSO/"><img src="https://raw.githubusercontent.com/gabrielaraujo-eng/nebulaSO/main/assets/nebula-banner.png" alt="Banner do Nébula, sistema operacional web" width="100%" /></a><br />
       <h3>Nébula — Sistema Operacional Web</h3>
       <a href="https://gabrielaraujo-eng.github.io/nebulaSO/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/nebulaSO">Repositório</a>
     </td>
