@@ -169,9 +169,9 @@ Os projetos estão organizados por tipo para facilitar a navegação. Cada card 
       <a href="https://gabrielaraujo-eng.github.io/manutencao-industrial-banco-360/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/manutencao-industrial-banco-360">Repositório</a>
     </td>
     <td align="center" width="50%">
-      <a href="https://nagato09-dev.github.io/roleta-do-caos/"><img src="https://raw.githubusercontent.com/Nagato09-dev/roleta-do-caos/main/assets/banner.png" alt="Prévia da Roleta do Caos" width="100%" /></a><br />
+      <a href="https://gabrielaraujo-eng.github.io/roleta-do-caos/"><img src="https://raw.githubusercontent.com/gabrielaraujo-eng/roleta-do-caos/main/assets/banner.png" alt="Prévia da Roleta do Caos" width="100%" /></a><br />
       <h3>Roleta do Caos</h3>
-      <a href="https://nagato09-dev.github.io/roleta-do-caos/">Abrir projeto</a> · <a href="https://github.com/Nagato09-dev/roleta-do-caos">Repositório</a>
+      <a href="https://gabrielaraujo-eng.github.io/roleta-do-caos/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/roleta-do-caos">Repositório</a>
     </td>
   </tr>
 </table>
@@ -304,4 +304,4 @@ Curso Técnico em Desenvolvimento de Sistemas no SENAI, com estudos de desenvolv
 
 - E-mail: [gabriellucio0908@gmail.com](mailto:gabriellucio0908@gmail.com)
 - LinkedIn: [Gabriel Lúcio de Araújo(fora do ar, por enquanto.)](https://github.com/gabrielaraujo-eng)
-- Outra conta com estudos e projetos: [@Nagato09-dev](https://github.com/Nagato09-dev)
+- GitHub: [@gabrielaraujo-eng](https://github.com/gabrielaraujo-eng)
