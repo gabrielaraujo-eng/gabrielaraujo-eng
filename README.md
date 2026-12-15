@@ -198,6 +198,14 @@ Os projetos estão organizados por tipo para facilitar a navegação. Cada card 
 <table width="100%">
   <tr>
     <td align="center" width="50%">
+      <a href="https://nagato09-dev.github.io/IndusTech/"><img src="https://drive.google.com/thumbnail?id=1zjDcuzzA9l15aYpdQhdDQlqB4mwRxy0_&amp;sz=w1600" alt="Banner do portal IndusTech" width="100%" /></a><br />
+      <h3>IndusTech — Portal Informativo Industrial</h3>
+      <a href="https://nagato09-dev.github.io/IndusTech/">Abrir projeto</a> · <a href="https://github.com/Nagato09-dev/IndusTech">Repositório</a>
+    </td>
+    <td></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
       <a href="https://gotavertice-gj.web.app/apresentacao/"><img src="https://raw.githubusercontent.com/gabrielaraujo-eng/GotaVertice/main/public/assets/gotavertice-social.jpg" alt="Prévia do GotaVértice" width="100%" /></a><br />
       <h3>GotaVértice</h3>
       <a href="https://gotavertice-gj.web.app/apresentacao/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/GotaVertice">Repositório</a>
