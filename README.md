@@ -238,7 +238,11 @@ Os projetos estão organizados por tipo para facilitar a navegação. Cada card 
       <h3>Prime Calculator</h3>
       <a href="https://gabrielaraujo-eng.github.io/prime-calculator/">Abrir projeto</a> · <a href="https://github.com/gabrielaraujo-eng/prime-calculator">Repositório</a>
     </td>
-    <td></td>
+    <td align="center" width="50%">
+      <a href="https://nagato09-dev.github.io/IndusTech/"><img src="https://drive.google.com/thumbnail?id=1zjDcuzzA9l15aYpdQhdDQlqB4mwRxy0_&amp;sz=w1600" alt="Banner do portal IndusTech" width="100%" /></a><br />
+      <h3>IndusTech — Portal Informativo Industrial</h3>
+      <a href="https://nagato09-dev.github.io/IndusTech/">Abrir projeto</a> · <a href="https://github.com/Nagato09-dev/IndusTech">Repositório</a>
+    </td>
   </tr>
 </table>
 
